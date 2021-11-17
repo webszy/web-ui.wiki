@@ -25,12 +25,12 @@ global|String|wbLoadingInstance|any String|the global variable name ref to insta
 show|Boolean|true|true,false|control the loading show or hide|
 
 # Process
-[x] fullScreen  
-[x] show the text  
-[x] change background color    
-[x] change the color of animation  
-[x] small block background color  
-[x] show or hide by global var  
-[ ] support custom loading  
+- [x] fullScreen  
+- [x] show the text  
+- [x] change background color    
+- [x] change the color of animation  
+- [x] small block background color  
+- [x] show or hide by global var  
+- [ ] support custom loading  
 
 # Doc is being competed.
