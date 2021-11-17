@@ -32,5 +32,5 @@ show|Boolean|true|true,false|control the loading show or hide|
 - [x] small block background color  
 - [x] show or hide by global var  
 - [ ] support custom loading  
-
+- [ ] props validators
 # Doc is being competed.
